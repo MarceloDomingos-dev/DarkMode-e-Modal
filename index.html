@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DarkMode e Modal</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <nav>
+        <ul>
+            <li>Botão 1</li>
+            <li>Botão 2</li>
+            <li>Botão 3</li>
+            <li>Botão 4</li>
+            <li>Botão 5</li>
+        </ul>
+
+        <div class="switch-wrapper" id="themeSwitch">
+            <div class="switch-btn" id="switchBtn">
+                <div class="toggle"></div>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container">
+        <div class="card" onclick="openModal(1)">Card 1</div>
+        <div class="card" onclick="openModal(2)">Card 2</div>
+        <div class="card" onclick="openModal(3)">Card 3</div>
+        <div class="card" onclick="openModal(4)">Card 4</div>
+        <div class="card" onclick="openModal(5)">Card 5</div>
+        <div class="card" onclick="openModal(6)">Card 6</div>
+        <div class="card" onclick="openModal(7)">Card 7</div>
+        <div class="card" onclick="openModal(8)">Card 8</div>
+    </div>
+
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <p id="modalText">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+            <button class="close-btn" onclick="closeModal()">Fechar</button>
+        </div>
+    </div>
+
+
+    <footer>
+        © 2025 - Marcelo Domingos
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
